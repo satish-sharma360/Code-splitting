@@ -1,0 +1,70 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #242424;
+}
+/* Container for the whole navbar */
+.nav-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 10%;
+  background-color: #242424; /* Dark theme */
+  color: #ffffff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  border-bottom: 1px solid white;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo-text {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #646cff; /* Primary Brand Color */
+}
+
+/* Links Container */
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+/* Standard Link State */
+.link {
+  text-decoration: none;
+  color: #cccc;
+  font-weight: 500;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  padding: 5px 0;
+}
+
+.link:hover {
+  color: #646cff;
+}
+
+/* ACTIVE LINK STYLE (Crucial for UX) */
+.link.active {
+  color: #ffffff;
+  border-bottom: 2px solid #646cff;
+  text-shadow: 0 0 8px rgba(100, 108, 255, 0.6);
+}
+
+/* Responsive adjustment for small screens */
+@media (max-width: 600px) {
+  .nav-wrapper {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+  }
+}
+
+h2{
+  text-align: center;
+  font-size: larger;
+  margin-top: 200px;
+  color: white;
+}
